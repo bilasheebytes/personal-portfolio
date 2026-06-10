@@ -1,0 +1,255 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,200;0,300;0,400&family=Raleway:wght@700&display=swap");
+
+:root {
+  --red: #be3144;
+  --blue: #45567d;
+  --gray: #303841;
+  --white: #f0f0f0;
+  --black: #000000;
+  --orange: #ff7f50;
+}
+
+html {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--white);
+}
+
+h1,
+h2 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  text-align: center;
+}
+
+a {
+  color: var(--white);
+  text-decoration: none;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  background: var(--red);
+  box-shadow: 0 0.125rem 0 rgba(0, 0, 0, 0.4);
+  z-index: 10;
+}
+
+nav ul {
+  display: flex;
+  margin-right: 1.25rem;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 1.25rem;
+  font-size: 1.375rem;
+}
+
+nav a:hover {
+  background: var(--blue);
+}
+
+#about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--black);
+  background-image: linear-gradient(62deg, #3a3d40 0%, #181719 100%);
+}
+
+#about h1 {
+  font-size: 3.75rem;
+}
+
+#about p {
+  color: var(--red);
+  font-size: 1.875rem;
+  font-style: italic;
+}
+
+#work {
+  padding: 6.25rem 1.25rem;
+  text-align: center;
+  background: var(--blue);
+}
+
+#work h2 {
+  font-size: 2.625rem;
+  max-width: 40rem;
+  margin: 0 auto 3.75rem auto;
+  border-bottom: 0.125rem solid var(--white);
+}
+
+#projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  grid-gap: 2.5rem;
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto 3.75rem;
+}
+
+.project {
+  background: var(--gray);
+  box-shadow: 0.0625rem 0.0625rem 0.125rem rgba(0, 0, 0, 0.5);
+  border-radius: 0.125rem;
+}
+
+.project img {
+  width: 100%;
+  height: calc(100% - 4.6875rem);
+  object-fit: cover;
+}
+
+.project p {
+  font-size: 1.25rem;
+  padding: 1.25rem 0.3125rem;
+}
+
+.project span {
+  color: var(--gray);
+  transition: color 0.3s ease-out;
+}
+
+.project:hover span {
+  color: var(--orange);
+}
+
+.button {
+  display: inline-block;
+  font-size: 1.25rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.125rem;
+  background: var(--gray);
+  transition: background 0.3s ease-out;
+}
+
+.button svg {
+  transform: translateX(0);
+  transition: transform 0.3s ease-out;
+}
+
+.button:hover {
+  background: var(--red);
+}
+
+.button:hover svg {
+  transform: translateX(0.125rem);
+}
+
+#contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  width: 100%;
+  height: 80vh;
+  padding: 0 1.25rem;
+  background: var(--gray);
+}
+
+#contact h2 {
+  font-size: 3.75rem;
+}
+
+#contact p {
+  font-style: italic;
+}
+
+.contact-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 61.25rem;
+  margin-top: 2.5rem;
+}
+
+.contact-links a {
+  display: inline-block;
+  font-size: 1.5rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.125rem;
+  text-shadow: 0.125rem 0.125rem 0.0625rem #1f1f1f;
+  transition: transform 0.3s ease-out;
+}
+
+.contact-links a:hover {
+  transform: translateY(0.5rem);
+}
+
+footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  padding: 1.25rem;
+  font-weight: 300;
+  background: var(--gray);
+  border-top: 0.25rem solid var(--red);
+}
+
+footer p {
+  margin: 1.25rem;
+}
+
+@media (max-width: 40.625rem) {
+  nav a {
+    font-size: 1.25rem;
+  }
+
+  #about h1 {
+    font-size: 2.5rem;
+  }
+
+  #about p {
+    font-size: 1.5rem;
+  }
+
+  #work h2 {
+    font-size: 2rem;
+    border-bottom: none;
+  }
+
+  #contact h2 {
+    font-size: 2rem;
+  }
+
+  .contact-links {
+    flex-direction: column;
+  }
+
+  .contact-links a {
+    font-size: 1.25rem;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+}
